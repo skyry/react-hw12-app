@@ -51,7 +51,7 @@ describe('UserProfile', () => {beforeEach(() => {vi.clearAllMocks();});
     render(<UserProfile loadingDelay={0} />);
     await user.click(screen.getByTestId('load-profile-button'));
 
-    await waitFor(() => {expect(screen.getByTestId('user-profile')).toBeInTheDocument();}, { timeout: 3000 });
+    await waitFor(() => {expect(screen.getByTestId('user-profile')).toBeInTheDocument();}, { timeout: 1000 });
 
     expect(screen.getByTestId('user-name')).toHaveTextContent(`Ім'я: ${mockUser.name}`);
     expect(screen.getByTestId('user-email')).toHaveTextContent(`Email: ${mockUser.email}`);
