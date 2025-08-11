@@ -1,0 +1,110 @@
+.user-profile {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.user-profile h2 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.initial-state {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.initial-state p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.load-button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.load-button:hover {
+  background-color: #218838;
+}
+
+.load-button:active {
+  background-color: #1e7e34;
+}
+
+.user-info {
+  margin-bottom: 20px;
+}
+
+.user-info p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+}
+
+.loading {
+  color: #007bff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.loading::before {
+  content: '';
+  width: 20px;
+  height: 20px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error {
+  color: #dc3545;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+button[data-testid="retry-button"],
+button[data-testid="refresh-button"] {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 5px;
+  transition: background-color 0.3s ease;
+}
+
+button[data-testid="retry-button"]:hover,
+button[data-testid="refresh-button"]:hover {background-color: #0056b3;}
+
+button[data-testid="retry-button"]:active,
+button[data-testid="refresh-button"]:active {background-color: #004085;}
